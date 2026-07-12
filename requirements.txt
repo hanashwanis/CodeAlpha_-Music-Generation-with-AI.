@@ -1,0 +1,7 @@
+music21==10.5.0
+tensorflow-cpu==2.21.0
+numpy>=1.26
+
+# Optional (for converting generated MIDI to WAV audio):
+# requires the fluidsynth binary + a General MIDI soundfont installed
+# separately at the OS level (see README.md "Converting MIDI to Audio")
